@@ -19,4 +19,7 @@ case "${1:-}" in
     export TOKEN="$2" TICKER="${3:-}"; S=scripts/list-market.js ;;
   *) sed -n 2,6p "$0"; exit 1 ;;
 esac
-cd "$ROOT/contracts" && npx hardhat run "$S" --network elysium
+cd "$ROOT/contracts" && npx hardhat run "$S" --network elysium || exit 1
+case "${1:-}" in
+  list-stocks|list-market) npm run export-abis --silent && echo "Site data updated. Publish it: git add -A && git commit -m \"List stocks\" && git push" ;;
+esac
