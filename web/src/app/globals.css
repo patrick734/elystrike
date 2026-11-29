@@ -11,10 +11,10 @@
   --faint: #5d6472;
   --line: rgba(255, 255, 255, 0.08);
   --line-2: rgba(255, 255, 255, 0.14);
-  --accent: #ffc53d;
-  --accent-hi: #ffe08a;
-  --accent-2: #5b8cff;
-  --accent-soft: rgba(255, 197, 61, 0.12);
+  --accent: #00e676;
+  --accent-hi: #69f0ae;
+  --accent-2: #2979ff;
+  --accent-soft: rgba(0, 230, 118, 0.12);
   --up: #2ee58a;
   --up-soft: rgba(46, 229, 138, 0.12);
   --down: #ff6b6b;
@@ -63,7 +63,7 @@ select {
 
 ::selection {
   background: var(--accent);
-  color: #1a1200;
+  color: #03140a;
 }
 
 .glow {
@@ -72,7 +72,7 @@ select {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(900px 520px at 85% -10%, rgba(255, 197, 61, 0.09), transparent 60%),
+    radial-gradient(900px 520px at 85% -10%, rgba(0, 230, 118, 0.09), transparent 60%),
     radial-gradient(700px 480px at -10% 30%, rgba(41, 121, 255, 0.08), transparent 60%);
 }
 
@@ -287,8 +287,8 @@ h3 {
 
 .btn.primary {
   background: var(--accent);
-  color: #1a1200;
-  box-shadow: 0 8px 28px -12px rgba(255, 197, 61, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  color: #03140a;
+  box-shadow: 0 8px 28px -12px rgba(0, 230, 118, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
 .btn.primary:hover:not(:disabled) {
@@ -926,7 +926,7 @@ img.tk-dot {
   border-radius: 20px;
   padding: 22px;
   background:
-    linear-gradient(160deg, rgba(255, 197, 61, 0.1), transparent 45%),
+    linear-gradient(160deg, rgba(0, 230, 118, 0.1), transparent 45%),
     linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 140px),
     var(--panel);
   border: 1px solid rgba(127, 182, 255, 0.25);
@@ -1221,7 +1221,7 @@ img.tk-dot {
   border-radius: 24px;
   padding: clamp(28px, 5vw, 56px);
   background:
-    radial-gradient(600px 300px at 90% 0%, rgba(255, 197, 61, 0.2), transparent 70%),
+    radial-gradient(600px 300px at 90% 0%, rgba(0, 230, 118, 0.2), transparent 70%),
     radial-gradient(500px 300px at 0% 100%, rgba(41, 121, 255, 0.18), transparent 70%),
     var(--panel);
   border: 1px solid rgba(127, 182, 255, 0.25);

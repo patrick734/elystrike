@@ -8,7 +8,7 @@ const here = __dirname;
 const web = path.join(here, "..", "web", "public");
 const S = fs.readFileSync(path.join(here, "SpaceGrotesk.woff2")).toString("base64");
 const M = fs.readFileSync(path.join(here, "JetBrainsMono.woff2")).toString("base64");
-const GOLD = "#ffc53d";
+const GOLD = "#00e676";
 const INK = "#f2f4f8";
 const BG = "#07090c";
 
@@ -21,7 +21,7 @@ const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><re
 const base = `<style>@font-face{font-family:S;src:url(data:font/woff2;base64,${S}) format("woff2");font-weight:300 700}
 @font-face{font-family:M;src:url(data:font/woff2;base64,${M}) format("woff2");font-weight:100 800}
 html,body{margin:0;background:${BG}}</style>`;
-const bg = `radial-gradient(ellipse at 82% 18%,rgba(255,197,61,.17),transparent 55%),radial-gradient(ellipse at 8% 100%,rgba(91,140,255,.14),transparent 50%),${BG}`;
+const bg = `radial-gradient(ellipse at 82% 18%,rgba(0,230,118,.16),transparent 55%),radial-gradient(ellipse at 8% 100%,rgba(41,121,255,.12),transparent 50%),${BG}`;
 const grid = `<div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px"></div>`;
 const word = `<span style="font-family:M;font-weight:800;letter-spacing:.14em">ELY<span style="color:${GOLD}">STRIKE</span></span>`;
 const line = "Covered calls · Cash-secured puts · Paid in HYPE";
