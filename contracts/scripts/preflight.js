@@ -105,7 +105,7 @@ async function main() {
 
   console.log("Markets");
   const L = config.launch;
-  if (!L.markets.length) warn("no markets in config/elysium.json launch.markets: the desk starts empty (list them later through the timelock)");
+  if (!L.markets.length) warn("no markets in config/elysium.json launch.markets: the desk starts empty (list them any time with ./govern.sh list-market)");
   for (const ticker of L.markets) {
     const t = config.stockTokens[ticker];
     if (!t || !ethers.isAddress(t.address || "")) {
