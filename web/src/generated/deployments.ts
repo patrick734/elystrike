@@ -18,4 +18,20 @@ export type Deployment = {
   markets: Record<string, { token: Addr; name: string }>;
 };
 
-export const deployments: Record<number, Deployment> = {} as Record<number, Deployment>;
+export const deployments: Record<number, Deployment> = {
+  "99901": {
+    "network": "elysium",
+    "chainId": 99901,
+    "markets": {},
+    "timelock": "0xBb0357A04c7a936754AD3Eb8bd4B8D47e717dDc4",
+    "block": 12771247,
+    "whype": "0x0269031ace34a7821e9D9980d087c35cE7c19EEF",
+    "token": null,
+    "tokenSetter": "0xE6e57121Ce8CfcA68d25e44eD3C3c9c675e118D1",
+    "swapAdapter": "0x263e79bcbF1D36445E47420B1C2589d412bf7203",
+    "buyBurn": "0x62D2d531Af25bb1F30Df6b794C15A34B306B893B",
+    "feeRouter": "0xFEa1A02b7442B808a8e0857a5de4F51D812b2Fa6",
+    "options": "0x99B5b93ce9132a0756F71BF5C500A79b79B47d28",
+    "lister": "0xE6e57121Ce8CfcA68d25e44eD3C3c9c675e118D1"
+  }
+} as Record<number, Deployment>;
