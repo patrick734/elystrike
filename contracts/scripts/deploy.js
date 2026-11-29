@@ -150,7 +150,13 @@ async function liveEnv() {
 }
 
 // Demo prices in HYPE, for the local desk only.
-const DEMO = { NVDA: ["NVIDIA", 5.1], TSLA: ["Tesla", 8.6], AAPL: ["Apple", 5.4], META: ["Meta", 17.7], GOOGL: ["Alphabet", 5.7] };
+const DEMO = {
+  wNVDAx: ["Wrapped NVIDIA xStock", 4.6],
+  EQTSLA: ["EQX Tokenized TSLA", 9.8],
+  wSPYx: ["Wrapped SP500 xStock", 16.4],
+  EQAAPL: ["EQX Tokenized AAPL", 5.7],
+  wQQQx: ["Wrapped Nasdaq xStock", 14.8],
+};
 
 async function localEnv() {
   console.log("Local demo: mock wrapped HYPE, stock tokens and swap venue");
@@ -158,7 +164,7 @@ async function localEnv() {
   const swap = await deploy("MockSwapAdapter");
   const stocks = {};
   for (const [ticker, [name, price]] of Object.entries(DEMO)) {
-    const token = await ethers.deployContract("MockERC20", [`${name} stock token`, ticker, 18]);
+    const token = await ethers.deployContract("MockERC20", [name, ticker, 18]);
     stocks[ticker] = { address: await token.getAddress(), name, price, token };
   }
   console.log(`  ${Object.keys(stocks).length} mock stock tokens`);
@@ -173,7 +179,7 @@ async function seedLocal(out, env, [, , , demo, trader]) {
   const options = await ethers.getContractAt("ElystrikeOptions", out.options);
   const ceil2 = (n) => hype((Math.ceil(n * 100) / 100).toFixed(2));
   let first = null;
-  for (const ticker of ["NVDA", "TSLA", "AAPL", "META"]) {
+  for (const ticker of Object.keys(DEMO).slice(0, 4)) {
     const s = env.stocks[ticker];
     await send(s.token.mint(demo.address, hype(20)));
     await send(s.token.connect(demo).approve(options, ethers.MaxUint256));

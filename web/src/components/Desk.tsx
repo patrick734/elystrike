@@ -121,6 +121,7 @@ function Offers({ market, offers, kind, now }: { market: Market; offers: Option[
     return (
       <div className="card tight" style={{ background: "var(--bg-2)" }}>
         <Empty title={`No ${kind === CALL ? "calls" : "puts"} on ${market.ticker} for sale right now.`}>Write one from the Write tab, or check another stock.</Empty>
+        <TxStatus {...tx} />
       </div>
     );
   }
