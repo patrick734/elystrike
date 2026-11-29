@@ -2,6 +2,8 @@
 //
 //   node tools/wallet.js create <name>          new keystore ~/.foundry/keystores/<name>, password in ~/.foundry/elystrike.pw
 //   node tools/wallet.js address <name>         prints the address of a keystore
+//   node tools/wallet.js export-key <name>      copies the private key to the clipboard (macOS) for 60 seconds, to import
+//                                               the wallet into a wallet app; never printed
 //   node tools/wallet.js keeper-secret [owner/repo]  new keeper wallet (repo defaults to this folder's GitHub remote); the key goes straight into the GitHub
 //                                                    secret KEEPER_PRIVATE_KEY via the gh CLI; prints the address only
 const fs = require("fs");
@@ -38,6 +40,30 @@ if (cmd === "create") {
   const pw = password();
   try { console.log(Wallet.fromEncryptedJsonSync(fs.readFileSync(file, "utf8"), pw).address); }
   catch { console.error(`${pwFile} does not unlock ${file}.`); process.exit(1); }
+} else if (cmd === "export-key") {
+  const file = path.join(dir, name || "");
+  if (!name || !fs.existsSync(file)) { console.error(`No keystore ${file}`); process.exit(1); }
+  const { execFileSync } = require("child_process");
+  let w;
+  try { w = Wallet.fromEncryptedJsonSync(fs.readFileSync(file, "utf8"), password()); }
+  catch { console.error(`${pwFile} does not unlock ${file}.`); process.exit(1); }
+  try { execFileSync("pbcopy", { input: w.privateKey }); }
+  catch { console.error("This needs macOS (pbcopy). Nothing was shown."); process.exit(1); }
+  const key = w.privateKey;
+  console.log(`The private key of ${w.address} is on your clipboard.`);
+  console.log("Paste it into your wallet app's \"import private key\" screen now. Never paste it into a chat, a website or a message.");
+  let left = 60;
+  const t = setInterval(() => {
+    left -= 1;
+    if (left > 0 && left % 15 === 0) console.log(`  clearing the clipboard in ${left}s`);
+    if (left <= 0) {
+      clearInterval(t);
+      // Clear it only if it still holds the key (you may have copied something else since).
+      const now = execFileSync("pbpaste").toString();
+      if (now === key) execFileSync("pbcopy", { input: "" });
+      console.log("Clipboard cleared.");
+    }
+  }, 1000);
 } else if (cmd === "keeper-secret") {
   const { spawnSync } = require("child_process");
   let repo = name;
@@ -58,6 +84,6 @@ if (cmd === "create") {
   if (set.status !== 0) { console.error(`could not store the secret: ${(set.stderr || "").trim()}`); process.exit(1); }
   console.log(w.address);
 } else {
-  console.error("usage: create <name> | address <name> | keeper-secret <owner/repo>");
+  console.error("usage: create <name> | address <name> | export-key <name> | keeper-secret <owner/repo>");
   process.exit(1);
 }
