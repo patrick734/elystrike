@@ -1,0 +1,22 @@
+{
+  "loopIntervalSeconds": 300,
+  "txConfirmations": 1,
+  "txTimeoutSeconds": 180,
+
+  "options": {
+    "releaseExpired": true,
+    "maxPerCycle": 20
+  },
+
+  "feeRouter": {
+    "enabled": true
+  },
+
+  "buyBurn": {
+    "enabled": true,
+    "slippageBps": 200,
+    "defaultRoute": "default",
+    "routes": {},
+    "extraInputs": []
+  }
+}
