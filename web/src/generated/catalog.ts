@@ -10,6 +10,71 @@ export const catalog = {
     "name": "Montra",
     "url": "https://montramarkets.xyz/"
   },
-  "stocks": {},
+  "stocks": {
+    "wNVDAx": {
+      "name": "Wrapped NVIDIA xStock",
+      "address": "0x11265018bf2d5a99fb71efae73ad670203c1df44"
+    },
+    "wSPYx": {
+      "name": "Wrapped SP500 xStock",
+      "address": "0x437c847644ff22cbcf0ea56896aa25504aad93b4"
+    },
+    "wQQQx": {
+      "name": "Wrapped Nasdaq xStock",
+      "address": "0x9039ebd84ee2a0e198eb265e692390762995872c"
+    },
+    "wMUx": {
+      "name": "Wrapped Micron Technology xStock",
+      "address": "0xd4012d8b8095345cf3a83a7c118bbcf58f617079"
+    },
+    "wSKHYx": {
+      "name": "Wrapped SK hynix xStock",
+      "address": "0x455dd9857dfc2cd599da185be0203ba8bb456603"
+    },
+    "EQTSLA": {
+      "name": "EQX Tokenized TSLA",
+      "address": "0x7559191f12413d122493fe43de6d0b4544c6579f"
+    },
+    "EQNVDA": {
+      "name": "EQX Tokenized NVDA",
+      "address": "0x5ceff5c7316067b81b537a9ae011d6882f0a558a"
+    },
+    "EQSPCX": {
+      "name": "EQX Tokenized SPCX",
+      "address": "0x8264c91cedfe6cc078116083d5a3e198c16b1898"
+    },
+    "EQANT": {
+      "name": "EQX Tokenized ANT",
+      "address": "0x529f5b123d6782f0a09f59587bc87d86adc65652"
+    },
+    "EQAAPL": {
+      "name": "EQX Tokenized AAPL",
+      "address": "0x60f8bf68d4b85cb9079fe68742edad328d35f004"
+    },
+    "EQMETA": {
+      "name": "EQX Tokenized META",
+      "address": "0x6a62e27ea23a933990e3b444cc23809314e9991b"
+    },
+    "EQMU": {
+      "name": "EQX Tokenized MU",
+      "address": "0x85854e22a602fff395240d0739d42e51f542018a"
+    },
+    "EQGOOG": {
+      "name": "EQX Tokenized GOOGL",
+      "address": "0x3adb8e7a4eda0a1581b59aa168aa5dbcb2880f51"
+    },
+    "EQAMZN": {
+      "name": "EQX Tokenized AMZN",
+      "address": "0xa98485140bc6d87c74b5fd59d11f086221cef0bc"
+    },
+    "EQSPY": {
+      "name": "EQX Tokenized SPY",
+      "address": "0xacc8303c19a7d686339304405e0519fc14f90b87"
+    },
+    "EQQQQ": {
+      "name": "EQX Tokenized QQQ",
+      "address": "0x6c4a8a4712c8deb7d14b97a35c6e96d2e83ae1b7"
+    }
+  },
   "markets": []
 } as const;

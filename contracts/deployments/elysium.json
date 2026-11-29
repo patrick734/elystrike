@@ -7,23 +7,23 @@
     "keeper": "0xb266D48E4378Aa47878B667760791E9F5666d5Eb"
   },
   "markets": {
-    "WNVDAX": {
+    "wNVDAx": {
       "token": "0x11265018bF2d5a99fb71EFaE73aD670203C1dF44",
       "name": "Wrapped NVIDIA xStock"
     },
-    "WSPYX": {
+    "wSPYx": {
       "token": "0x437c847644ff22Cbcf0eA56896aA25504Aad93b4",
       "name": "Wrapped SP500 xStock"
     },
-    "WQQQX": {
+    "wQQQx": {
       "token": "0x9039Ebd84eE2a0e198EB265E692390762995872C",
       "name": "Wrapped Nasdaq xStock"
     },
-    "WMUX": {
+    "wMUx": {
       "token": "0xD4012d8b8095345cF3a83a7C118BbCf58F617079",
       "name": "Wrapped Micron Technology xStock"
     },
-    "WSKHYX": {
+    "wSKHYx": {
       "token": "0x455dD9857DfC2CD599DA185bE0203ba8Bb456603",
       "name": "Wrapped SK hynix xStock"
     },

@@ -21,23 +21,23 @@
     "url": "https://montramarkets.xyz/"
   },
   "stockTokens": {
-    "WNVDAX": {
+    "wNVDAx": {
       "name": "Wrapped NVIDIA xStock",
       "address": "0x11265018bf2d5a99fb71efae73ad670203c1df44"
     },
-    "WSPYX": {
+    "wSPYx": {
       "name": "Wrapped SP500 xStock",
       "address": "0x437c847644ff22cbcf0ea56896aa25504aad93b4"
     },
-    "WQQQX": {
+    "wQQQx": {
       "name": "Wrapped Nasdaq xStock",
       "address": "0x9039ebd84ee2a0e198eb265e692390762995872c"
     },
-    "WMUX": {
+    "wMUx": {
       "name": "Wrapped Micron Technology xStock",
       "address": "0xd4012d8b8095345cf3a83a7c118bbcf58f617079"
     },
-    "WSKHYX": {
+    "wSKHYx": {
       "name": "Wrapped SK hynix xStock",
       "address": "0x455dd9857dfc2cd599da185be0203ba8bb456603"
     },

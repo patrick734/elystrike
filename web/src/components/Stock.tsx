@@ -5,7 +5,7 @@ import type { Market } from "@/lib/data";
 
 /** The listed company behind a token ticker: wNVDAx -> NVDA, EQTSLA -> TSLA, EQGOOG -> GOOG. */
 export function underlying(ticker: string) {
-  return ticker.replace(/^w([A-Za-z]+)x$/, "$1").replace(/^EQ(?=[A-Z]{2,})/, "").toUpperCase();
+  return ticker.replace(/^w([A-Za-z]+)x$/i, "$1").replace(/^EQ(?=[A-Z]{2,})/, "").toUpperCase();
 }
 
 function logoSources(ticker: string) {
