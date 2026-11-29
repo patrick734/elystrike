@@ -3,8 +3,13 @@
 import { useState } from "react";
 import type { Market } from "@/lib/data";
 
+/** The listed company behind a token ticker: wNVDAx -> NVDA, EQTSLA -> TSLA, EQGOOG -> GOOG. */
+export function underlying(ticker: string) {
+  return ticker.replace(/^w([A-Za-z]+)x$/, "$1").replace(/^EQ(?=[A-Z]{2,})/, "").toUpperCase();
+}
+
 function logoSources(ticker: string) {
-  const s = encodeURIComponent(ticker.toUpperCase());
+  const s = encodeURIComponent(underlying(ticker));
   return [`https://financialmodelingprep.com/image-stock/${s}.png`, `https://assets.parqet.com/logos/symbol/${s}?format=png`];
 }
 
@@ -27,7 +32,7 @@ export function Logo({ ticker, size = "" }: { ticker: string; size?: "" | "sm" |
   }
   return (
     <span className={`tk-dot ${size}`} aria-hidden="true">
-      {ticker.slice(0, 2)}
+      {underlying(ticker).slice(0, 2)}
     </span>
   );
 }

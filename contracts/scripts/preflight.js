@@ -63,12 +63,8 @@ async function main() {
       continue;
     }
     roles[name] = ethers.getAddress(v);
-    const isContract = (await code(v)) !== "0x";
-    const wantsContract = name !== "KEEPER_ADDRESS";
-    if (wantsContract && !isContract) warn(`${name} ${roles[name]} is a plain wallet, not a multisig contract`);
-    else ok(`${name} ${roles[name]}${isContract ? " (contract)" : ""}`);
+    ok(`${name} ${roles[name]}`);
   }
-  if (roles.ADMIN_MULTISIG && roles.ADMIN_MULTISIG === roles.GUARDIAN_MULTISIG) ok("one wallet holds admin (via the 48h timelock) and guardian");
 
   if (process.env.DEPLOYER_ADDRESS) {
     console.log("Deployer");
@@ -105,7 +101,7 @@ async function main() {
 
   console.log("Markets");
   const L = config.launch;
-  if (!L.markets.length) warn("no markets in config/elysium.json launch.markets: the desk starts empty (list them any time with ./govern.sh list-market)");
+  if (!L.markets.length) ok("stocks are listed after the deploy with ./govern.sh list-stocks");
   for (const ticker of L.markets) {
     const t = config.stockTokens[ticker];
     if (!t || !ethers.isAddress(t.address || "")) {

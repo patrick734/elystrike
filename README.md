@@ -63,10 +63,10 @@ before it exists: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_X_URL`, `NEXT_PUBLIC_TELE
    ```
    The keystore password is kept in `~/.foundry/elystrike.pw`: back up that file and `~/.foundry/keystores/elystrike-dev`
    together. Put the keeper address in `launch.env` (copy `launch.env.example`), and send a little HYPE to both wallets for gas.
-2. **Markets (optional now).** Stock tokens listed in `contracts/config/elysium.json` go live with the deploy. You can
-   also deploy with none and list each one later from the dev wallet, with no timelock wait:
-   `./govern.sh list-market 0x<stock token> NVDA`. The dev wallet can only list and delist; it can't touch fees,
-   limits or anyone's collateral.
+2. **Stocks.** `contracts/config/elysium.json` holds the stock tokens found on Elysium (xStocks and EQX tokenized
+   stocks). After the deploy, `./govern.sh list-stocks` lists every one the desk doesn't list yet, from the dev wallet
+   with no timelock wait; `./govern.sh list-market 0x<token> TICKER` lists a single new one. The dev wallet can only
+   list and delist; it can't touch fees, limits or anyone's collateral.
 3. **Rehearse, then deploy.** `./launch.sh --rehearsal` runs the whole deploy on a local copy of Elysium and spends
    nothing; `./launch.sh` deploys for real.
 4. **Publish.** Commit and push (the site and the keeper pick up `contracts/deployments/elysium.json`), then
