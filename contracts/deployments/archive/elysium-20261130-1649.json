@@ -1,0 +1,88 @@
+{
+  "network": "elysium",
+  "chainId": 99901,
+  "roles": {
+    "admin": "0xE6e57121Ce8CfcA68d25e44eD3C3c9c675e118D1",
+    "guardian": "0xE6e57121Ce8CfcA68d25e44eD3C3c9c675e118D1",
+    "keeper": "0xb266D48E4378Aa47878B667760791E9F5666d5Eb"
+  },
+  "markets": {
+    "wNVDAx": {
+      "token": "0x11265018bF2d5a99fb71EFaE73aD670203C1dF44",
+      "name": "Wrapped NVIDIA xStock"
+    },
+    "wSPYx": {
+      "token": "0x437c847644ff22Cbcf0eA56896aA25504Aad93b4",
+      "name": "Wrapped SP500 xStock"
+    },
+    "wQQQx": {
+      "token": "0x9039Ebd84eE2a0e198EB265E692390762995872C",
+      "name": "Wrapped Nasdaq xStock"
+    },
+    "wMUx": {
+      "token": "0xD4012d8b8095345cF3a83a7C118BbCf58F617079",
+      "name": "Wrapped Micron Technology xStock"
+    },
+    "wSKHYx": {
+      "token": "0x455dD9857DfC2CD599DA185bE0203ba8Bb456603",
+      "name": "Wrapped SK hynix xStock"
+    },
+    "EQTSLA": {
+      "token": "0x7559191F12413d122493Fe43dE6d0B4544C6579F",
+      "name": "EQX Tokenized TSLA"
+    },
+    "EQNVDA": {
+      "token": "0x5CeFf5C7316067b81B537a9aE011d6882f0A558A",
+      "name": "EQX Tokenized NVDA"
+    },
+    "EQSPCX": {
+      "token": "0x8264c91CedFE6CC078116083d5a3e198c16B1898",
+      "name": "EQX Tokenized SPCX"
+    },
+    "EQANT": {
+      "token": "0x529F5B123D6782f0A09f59587Bc87D86aDC65652",
+      "name": "EQX Tokenized ANT"
+    },
+    "EQAAPL": {
+      "token": "0x60F8bf68d4B85CB9079FE68742edAd328d35f004",
+      "name": "EQX Tokenized AAPL"
+    },
+    "EQMETA": {
+      "token": "0x6a62E27ea23a933990e3B444cC23809314E9991B",
+      "name": "EQX Tokenized META"
+    },
+    "EQMU": {
+      "token": "0x85854E22a602FFF395240d0739D42E51f542018a",
+      "name": "EQX Tokenized MU"
+    },
+    "EQGOOG": {
+      "token": "0x3ADb8e7a4EDa0A1581b59AA168Aa5dbCB2880f51",
+      "name": "EQX Tokenized GOOGL"
+    },
+    "EQAMZN": {
+      "token": "0xA98485140Bc6d87C74B5fd59D11F086221Cef0bC",
+      "name": "EQX Tokenized AMZN"
+    },
+    "EQSPY": {
+      "token": "0xacC8303c19a7D686339304405E0519fC14f90b87",
+      "name": "EQX Tokenized SPY"
+    },
+    "EQQQQ": {
+      "token": "0x6c4a8a4712c8dEB7d14b97A35c6e96d2e83aE1b7",
+      "name": "EQX Tokenized QQQ"
+    }
+  },
+  "timelock": "0xBb0357A04c7a936754AD3Eb8bd4B8D47e717dDc4",
+  "block": 12771247,
+  "whype": "0x0269031ace34a7821e9D9980d087c35cE7c19EEF",
+  "token": null,
+  "tokenSetter": "0xE6e57121Ce8CfcA68d25e44eD3C3c9c675e118D1",
+  "swapAdapter": "0x263e79bcbF1D36445E47420B1C2589d412bf7203",
+  "buyBurn": "0x62D2d531Af25bb1F30Df6b794C15A34B306B893B",
+  "feeRouter": "0xFEa1A02b7442B808a8e0857a5de4F51D812b2Fa6",
+  "options": "0x99B5b93ce9132a0756F71BF5C500A79b79B47d28",
+  "lister": "0xE6e57121Ce8CfcA68d25e44eD3C3c9c675e118D1",
+  "pendingTimelockAcceptances": [
+    "0x263e79bcbF1D36445E47420B1C2589d412bf7203"
+  ]
+}

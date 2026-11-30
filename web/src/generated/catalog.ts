@@ -76,5 +76,22 @@ export const catalog = {
       "address": "0x6c4a8a4712c8deb7d14b97a35c6e96d2e83ae1b7"
     }
   },
-  "markets": []
+  "markets": [
+    "wNVDAx",
+    "wSPYx",
+    "wQQQx",
+    "wMUx",
+    "wSKHYx",
+    "EQTSLA",
+    "EQNVDA",
+    "EQSPCX",
+    "EQANT",
+    "EQAAPL",
+    "EQMETA",
+    "EQMU",
+    "EQGOOG",
+    "EQAMZN",
+    "EQSPY",
+    "EQQQQ"
+  ]
 } as const;
