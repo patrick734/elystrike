@@ -90,7 +90,24 @@
     "timelockDelaySeconds": 172800,
     "buyBurnMinIntervalSeconds": 3600,
     "buyBurnMaxHypePerRun": 25,
-    "markets": [],
+    "markets": [
+      "wNVDAx",
+      "wSPYx",
+      "wQQQx",
+      "wMUx",
+      "wSKHYx",
+      "EQTSLA",
+      "EQNVDA",
+      "EQSPCX",
+      "EQANT",
+      "EQAAPL",
+      "EQMETA",
+      "EQMU",
+      "EQGOOG",
+      "EQAMZN",
+      "EQSPY",
+      "EQQQQ"
+    ],
     "options": {
       "feeBps": 100,
       "minNotionalHype": 1

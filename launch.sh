@@ -41,6 +41,12 @@ echo "Keeper:     $KEEPER_ADDRESS"
 
 OUT="$C/deployments/elysium.json"
 if [ $REHEARSAL = 0 ] && [ -f "$OUT" ] && [ $FORCE = 0 ]; then stop "contracts/deployments/elysium.json exists: already deployed. Use --force only for a second deployment."; fi
+if [ $REHEARSAL = 0 ] && [ -f "$OUT" ]; then
+  # A second deployment keeps the first one's record: contracts/deployments/archive/elysium-<time>.json.
+  mkdir -p "$C/deployments/archive"
+  ARCHIVED="$C/deployments/archive/elysium-$(date -u +%Y%m%d-%H%M).json"
+  cp "$OUT" "$ARCHIVED" && echo "Previous deployment saved to ${ARCHIVED#$ROOT/}"
+fi
 
 cd "$C" || exit 1
 step "Compiling"
